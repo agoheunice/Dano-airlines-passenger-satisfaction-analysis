@@ -12,11 +12,16 @@ The objective was to uncover trends in passenger satisfaction across travel type
 
 
 ## Tools Used:
-1. Microsoft Excel
-2. Power Query
-3. PivotTables & PivotCharts
-4. Excel Dashboard
-5. Data Visualization
+
+-Microsoft Excel
+
+-Power Query
+
+-PivotTables & PivotCharts
+
+-Excel Dashboard
+
+-Data Visualization
 
 ## Key Metrics:
 
@@ -30,12 +35,19 @@ The objective was to uncover trends in passenger satisfaction across travel type
 ## Skills / Concepts Demonstrated:
 
 -Data Cleaning and Transformation using Power Query
+
 -Data Validation and Quality Checks
+
 -PivotTables and PivotCharts
+
 -Interactive Dashboard Design
+
 -KPI Development using PivotTable calculations
+
 -Data Visualization and Storytelling
+
 -Business Insight Generation
+
 -Microsoft Excel (Advanced)
 
 ## Visualization & Analysis:
