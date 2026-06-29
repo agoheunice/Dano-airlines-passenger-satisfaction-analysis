@@ -29,20 +29,21 @@ The objective was to uncover trends in passenger satisfaction across travel type
 
 ## Skills / Concepts Demonstrated:
 
-1. Data Cleaning and Transformation using Power Query
-2. Data Validation and Quality Checks
-3. PivotTables and PivotCharts
-4. Interactive Dashboard Design
-5. KPI Development using PivotTable calculations
-6. Data Visualization and Storytelling
-7. Business Insight Generation
-8. Microsoft Excel (Advanced)
+-Data Cleaning and Transformation using Power Query
+-Data Validation and Quality Checks
+-PivotTables and PivotCharts
+-Interactive Dashboard Design
+-KPI Development using PivotTable calculations
+-Data Visualization and Storytelling
+-Business Insight Generation
+-Microsoft Excel (Advanced)
 
 ## Visualization & Analysis:
 
 ![](https://github.com/agoheunice/Dano-airlines-passenger-satisfaction-analysis/blob/main/Dano%20Airline%20Dashboard.png)
 
-## Analysis
+### Analysis
+
 The dataset was first cleaned by handling missing values, correcting data types, standardizing field names, and preparing the data for analysis. PivotTables were then used to investigate passenger satisfaction from different perspectives, including service quality, travel class, travel type, and flight delays.
 
 The analysis showed that Business Class passengers recorded the highest satisfaction levels, while Economy passengers were less satisfied. Business travelers were generally more satisfied than personal travelers, and satisfaction consistently declined as flight delays increased. Among the service attributes, Baggage Handling and On-board Service received the highest average ratings, whereas In-flight Wi-Fi Service received the lowest, highlighting it as the weakest aspect of the customer experience.
@@ -51,6 +52,8 @@ An interactive dashboard was developed to allow users to filter results by trave
 
 
 ## Conclusion and Recommendations
+
 The analysis indicates that passenger satisfaction is strongly influenced by service quality, travel class, and flight punctuality. Improving lower-rated services, particularly In-flight Wi-Fi and reducing delays could significantly enhance the customer experience. Additionally, applying the high service standards observed in Business Class across other travel classes may help increase satisfaction among Economy passengers.
 
 The dashboard provides decision-makers with an interactive tool for monitoring passenger satisfaction and identifying operational areas that require improvement.
+
